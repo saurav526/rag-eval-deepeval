@@ -37,6 +37,9 @@ def run(rag):
         )
 
     # 3. THE THREE TRIAD METRICS
+    # The triad metrics are all LLM-based, and they all use the same judge model (gpt-4o-mini) to score the output. The threshold is used to determine pass/fail for each metric.
+
+    # these are the built-in metrics that come with DeepEval. You can also write your own custom metrics if you want to evaluate other aspects of the output.
     metrics = [
         ContextualRelevancyMetric(threshold=THRESHOLD, model=JUDGE_MODEL, include_reason=True),
         FaithfulnessMetric(threshold=THRESHOLD, model=JUDGE_MODEL, include_reason=True),
