@@ -34,6 +34,8 @@ def run(rag):
         )
 
     # 3. THREE APPLICATION-LEVEL QUALITY METRICS
+    # 3a. CORRECTNESS --- reference-based, judges TRUTH (not coverage or length)
+
     # Input: Generated Answer + Reference Answer
 
     # Create / Apply Rulebook
