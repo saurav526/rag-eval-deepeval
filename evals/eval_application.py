@@ -116,6 +116,27 @@ def run(rag):
     )
 
     # 3c. STYLE --- reference-free, judges TONE only (note: no EXPECTED_OUTPUT)
+    #   1. Input
+
+    # User query + generated RAG answer + expected style requirements
+
+    # 2. Create / Apply Rulebook
+
+    # Define language, tone, clarity, formatting and readability rules.
+
+    # 3. Apply Scoring Rubric
+
+    # Assign marks to each style criterion.
+
+    # 4. Probability / Confidence Analysis
+
+    # Assess the evaluator's confidence in each criterion's rating.
+
+    # 5. Calculate Weighted Average
+
+    # Combine rubric marks using criterion weights.
+
+    # 6. Final Style Score
     style = GEval(
         name="Style",
         evaluation_steps=[
