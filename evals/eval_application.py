@@ -76,6 +76,25 @@ def run(rag):
     )
 
     # 3b. COMPLETENESS --- reference-based, judges COVERAGE (not correctness)
+    # Input: Query + Reference Answer + Generated Answer
+
+    # Create / Apply Rulebook
+
+    # Define what information is mandatory and optional.
+
+    # Extract Expected Key Points
+
+    # Break the reference answer into atomic facts or requirements.
+
+    # Apply Scoring Rubric
+
+    # Assign marks according to coverage of each key point.
+
+    # Probability / Weight Analysis
+
+    # Weight important information and evaluate its coverage.
+
+    # Final Completeness Score
     completeness = GEval(
         name="Completeness",
         evaluation_steps=[
