@@ -34,6 +34,25 @@ def run(rag):
         )
 
     # 3. THREE APPLICATION-LEVEL QUALITY METRICS
+    # Input: Generated Answer + Reference Answer
+
+    # Create / Apply Rulebook
+
+    # Define factual accuracy, evidence and error-handling rules.
+
+    # Apply Scoring Rubric
+
+    # Assign marks to each correctness criterion.
+
+    # Token / Claim Probability Analysis
+
+    # Assess the probability or confidence associated with generated claims or tokens.
+
+    # Calculate Weighted Score
+
+    # Combine criterion marks and their defined weights.
+
+    # Final Correctness Score
 
     # 3a. CORRECTNESS --- reference-based, judges TRUTH (not coverage or length)
     correctness = GEval(
